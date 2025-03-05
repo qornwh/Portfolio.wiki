@@ -3,7 +3,6 @@
 ## 사용 언어, 툴
 
 - 게임개발 : C++, C#, Unreal, VisualStudio, Rider
-- 툴개발 : JavaScript, Node.js, VSCode
 
 ---
 
