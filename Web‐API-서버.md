@@ -1,7 +1,7 @@
 # Web-API 서버
 
 ## ASP 서버
- - 모든 api는는 필요한 파라미터나 응답 데이터들은 스펙이 변경이나 크기가 너무 큰 문제가 있었습니다.
+ - 모든 api는 필요한 파라미터나 응답 데이터들은 스펙이 변경이나 크기가 너무 큰 문제가 있었습니다.
    - 이런 문제를 고려해 get(parameter)이 아닌 ```post(body)```로 구성되어 있습니다.
  - 2가지의 다른 테이블의 쿼리가 동시에 성공적으로 작동해야 되는 경우 트랜잭션 사용 했습니다.[(코드 링크)](https://github.com/qornwh/MMO_GameServer/blob/9fc45c864d072dcb50d9c2410183c6b1ae976958/MMO_ApiServer_ASP/MMO_ApiServer_ASP/Controllers/Service/AccountService.cs#L189)
 
